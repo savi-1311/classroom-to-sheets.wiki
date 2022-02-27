@@ -1,4 +1,9 @@
-`function listCourses() {
+## Copy the following code in your Google App Scripts Editor. 💻
+***
+
+
+```javascript
+function listCourses() {
   /**
  * @OnlyCurrentDoc
  */
@@ -105,4 +110,5 @@ function menuItem1() {
 
 function menuItem2() {
   listCourses();
-}`
+}
+```
